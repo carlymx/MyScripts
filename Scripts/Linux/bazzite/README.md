@@ -20,9 +20,11 @@ Colección de scripts para **Bazzite** (Fedora Atomic / imagen basada en ostree,
 ## `actualizar-bazzite.sh`
 
 ```bash
-./actualizar-bazzite.sh          # actualización normal
-./actualizar-bazzite.sh --help   # ayuda
+bash actualizar-bazzite.sh           # actualización normal
+bash actualizar-bazzite.sh --help    # ayuda
 ```
+
+(También funciona `./actualizar-bazzite.sh` si el archivo tiene permiso de ejecución.)
 
 Pasos:
 
