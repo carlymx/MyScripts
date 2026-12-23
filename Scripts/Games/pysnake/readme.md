@@ -37,7 +37,7 @@ pip install pygame
 Descarga o clona este repositorio, navega hasta la carpeta del juego y ejecuta el archivo principal con el siguiente comando:
 
 ```bash
-python snake.py
+python3 pysnake.py
 ```
 
 Si deseas modificar el código, puedes abrirlo en cualquier editor de texto o en un entorno de desarrollo como **VS Code**, **PyCharm** o **IDLE de Python**.

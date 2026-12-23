@@ -8,7 +8,7 @@ Este repositorio contiene un script de desinstalación completo para eliminar Qw
 
 ## Descripción
 
-El script `desisntalar_QwenCli.sh` proporciona una solución de limpieza completa para:
+El script `"desisntalar QwenCli.sh"` (el nombre del archivo original lleva espacio y la errata «desisntalar») proporciona una solución de limpieza completa para:
 - Paquetes npm globales de Qwen CLI
 - Paquetes de sistema Node.js y npm
 - Directorios de configuración y archivos de caché
@@ -19,11 +19,13 @@ El script `desisntalar_QwenCli.sh` proporciona una solución de limpieza complet
 
 ```bash
 # Hacer el script ejecutable
-chmod +x desisntalar_QwenCli.sh
+chmod +x "desisntalar QwenCli.sh"
 ```
 
+```bash
 # Ejecutar el desinstalador
-./desisntalar_QwenCli.sh
+./"desisntalar QwenCli.sh"
+```
 
 Qué Hace el Script
 

@@ -9,7 +9,7 @@ This repository contains a comprehensive uninstaller script for completely remov
 
 ## Description
 
-The `desisntalar_QwenCli.sh` script provides a complete cleanup solution for:
+The `"desisntalar QwenCli.sh"` script (yes, the original filename contains a space and the typo «desisntalar») provides a complete cleanup solution for:
 - Qwen CLI global npm packages
 - Node.js and npm system packages
 - Configuration directories and cache files
@@ -20,11 +20,13 @@ The `desisntalar_QwenCli.sh` script provides a complete cleanup solution for:
 
 ```bash
 # Make the script executable
-chmod +x desisntalar_QwenCli.sh
+chmod +x "desisntalar QwenCli.sh"
 ```
 
+```bash
 # Run the uninstaller
-./desisntalar_QwenCli.sh
+./"desisntalar QwenCli.sh"
+```
 
 What the Script Does
 

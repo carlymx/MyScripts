@@ -52,7 +52,9 @@ The script requires the following tools:
    ```
 
 2. Make the script executable:
-    ```./pdf_optimizer.sh```
+   ```bash
+   chmod +x pdf_optimizer.sh
+   ```
 
 You will be asked for: 
 
@@ -63,8 +65,8 @@ You will be asked for:
 
 🧪 Example
 
-    ```
-    $ ./optimizar_PDF.sh
+    ```bash
+    $ ./pdf_optimizer.sh
     🔍 Checking dependencies...
     ✅ All dependencies are installed.
     ----------------------------------------

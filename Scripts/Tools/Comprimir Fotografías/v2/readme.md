@@ -45,7 +45,7 @@ convertidos/
 ## 📋 Ejecución
 
 ```bash
-python convertir_fotos.py
+python3 Compresor_Fotografico_v2.7.py
 ```
 
 Durante la ejecución, el script mostrará el progreso y, al final, un resumen con:

@@ -1,6 +1,6 @@
 [📹 Ver video del funcionamiento](https://i.imgur.com/HMyX58j.mp4)
 
-# Conversor y Compresor de Imágenes RAW a Formatos Comunes — v3.3
+# Conversor y Compresor de Imágenes RAW a Formatos Comunes — v3.4
 
 ## 📌 Descripción
 
@@ -59,7 +59,7 @@ fotos_convertidos/
 ## 📋 Ejecución
 
 ```bash
-python compresor_fotografico_v3.3.py
+python3 Compresor_Fotografoco_v3.4.py
 ```
 
 ## 📄 Ejemplo de Uso

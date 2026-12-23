@@ -1,4 +1,4 @@
-Descripción del script 'compresor_fotografias_v1.4.py'
+Descripción del script 'comprimir_fotografias_v1.4.py'
 
 Este script es una herramienta de Python para procesar y comprimir imágenes JPG y JPEG de forma masiva. Su función principal es identificar fotografías que superan un tamaño de archivo predefinido y, opcionalmente, crear una copia comprimida de esas imágenes en un directorio de destino. La compresión se realiza manteniendo los metadatos EXIF originales para no perder información importante de la fotografía, como la fecha y hora de la toma o los ajustes de la cámara.
 

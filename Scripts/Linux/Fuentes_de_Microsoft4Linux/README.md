@@ -271,7 +271,7 @@ Please ensure your contributions:
 
 ## License
 
-This project is licensed under the [MIT License](LICENSE) - see the LICENSE file for details.
+This project is licensed under the [MIT License](../../../LICENSE) - see the LICENSE file for details.
 
 **Note on Fonts:** The fonts included in this package are proprietary Microsoft products. This installer script is provided as a utility to help users who already have legitimate access to these fonts install them on Linux systems. Please ensure you comply with Microsoft's font licensing terms.
 

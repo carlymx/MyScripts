@@ -177,7 +177,7 @@ O desde el menú interactivo: Opción 2 → Restaurar backup
 
 ## Licencia
 
-MIT License - Ver [LICENSE](../../../../LICENSE)
+MIT License - Ver [LICENSE](../../../LICENSE)
 
 ## Autor
 

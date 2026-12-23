@@ -322,7 +322,7 @@ Por favor, asegúrate de que tus contribuciones:
 
 ## Licencia
 
-Este proyecto está licenciado bajo la [Licencia MIT](LICENSE) - consulta el archivo LICENSE para más detalles.
+Este proyecto está licenciado bajo la [Licencia MIT](../../../LICENSE) - consulta el archivo LICENSE para más detalles.
 
 **Nota sobre las Fuentes:** Las fuentes incluidas en este paquete son productos propietarios de Microsoft. Este script de instalación se proporciona como una utilidad para ayudar a los usuarios que ya tienen acceso legítimo a estas fuentes a instalarlas en sistemas Linux. Por favor, asegúrate de cumplir con los términos de licenciamiento de fuentes de Microsoft.
 

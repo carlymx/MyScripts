@@ -10,7 +10,7 @@ Colección de scripts para **Bazzite** (Fedora Atomic / imagen basada en ostree,
 | `actualizar-bazzite.test.sh` | Banco de pruebas de `actualizar-bazzite.sh` (100 comprobaciones). No modifica el sistema. |
 | `limpiar_bazzite.sh` | Limpieza segura de disco: Flatpak, contenedores (Podman/Distrobox), `~/.cache`, papelera, journal, descargas de Steam y sistema base (rpm-ostree/ostree). Pregunta antes de borrar y escribe informe con lo liberado. |
 | `limpiar_grub_bazzite.sh` | Limpia configuraciones manuales de GRUB y fuerza la detección nativa de sistemas operativos (útil para arreglar el arranque dual con Windows 11). |
-| `user_cloner/` | `user_cloner.sh`, asistente interactivo para clonar perfiles de usuario en Bazzite. Ver `user_cloner/AGENTS.md`. |
+| `user_cloner/` | `user_cloner.sh`, asistente interactivo para clonar perfiles de usuario en Bazzite. Ver [`user_cloner/README.md`](user_cloner/README.md) y `user_cloner/AGENTS.md`. |
 
 ## Requisitos
 
