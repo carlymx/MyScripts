@@ -19,6 +19,16 @@ Colección de scripts para **Bazzite** (Fedora Atomic / imagen basada en ostree,
 - `sudo` para los pasos de sistema de `limpiar_bazzite.sh`; `flatpak`, `podman`, `distrobox`, `journalctl`, `rpm-ostree`, `ostree` y utilidades básicas (`du`, `df`, `find`, `numfmt`) son opcionales y se omiten si faltan.
 - Opcional: `shellcheck` para validar los scripts.
 
+## Permisos de ejecución
+
+Al descargar o clonar el repositorio, los scripts pueden venir sin permiso de ejecución. Dáselo una vez antes de usarlos:
+
+```bash
+chmod +x *.sh user_cloner/user_cloner.sh
+```
+
+O solo al que vayas a usar (`chmod +x limpiar_bazzite.sh`, `chmod +x actualizar-bazzite.sh`). Si no les das permiso de ejecución, también funcionan invocándolos con `bash` (`bash actualizar-bazzite.sh`, `bash limpiar_bazzite.sh`).
+
 ## `actualizar-bazzite.sh`
 
 ```bash
