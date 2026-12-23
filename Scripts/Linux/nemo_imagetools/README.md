@@ -11,6 +11,7 @@ Acciones de **Nemo** (Cinnamon) para convertir o recomprimir imágenes seleccion
 | `v2/nemo_imagetools_v2.sh` | Script v2: recibe un perfil de compresión (`jpg60`, `jpg80`, `jpg100`, `pnghigh`, `pnglow`) y las imágenes; genera copias en `~/Imágenes/Comprimidas`. |
 | `v2/convertir_imagenes_v2(*).nemo_action` | 5 acciones v2, una por perfil, agrupadas en submenú. |
 | `v2/Organizar Acciones en NEMO.png` | Captura de cómo organizar el submenú en Nemo. |
+| `instalar_acciones.sh` | Instalador: copia las acciones elegidas a `~/.local/share/nemo/actions/` y reescribe su `Exec=` a la ruta real de este repositorio. |
 | `leeme` | Nota original de instalación (se conserva como referencia). |
 
 ## Requisitos
@@ -25,24 +26,19 @@ sudo apt install imagemagick pngquant
 
 ## Instalación
 
-1. Copia o enlaza los `.nemo_action` que quieras a `~/.local/share/nemo/actions/`:
+1. Instala las acciones (por defecto la v2; para la v1: `bash instalar_acciones.sh v1`):
 
    ```bash
-   mkdir -p ~/.local/share/nemo/actions
-   cp v2/*.nemo_action ~/.local/share/nemo/actions/
+   bash instalar_acciones.sh v2
    ```
 
-2. **Edita la ruta** de `Exec=` dentro de cada `.nemo_action`. Viene con la ruta del autor:
+   El instalador copia los `.nemo_action` a `~/.local/share/nemo/actions/` y reescribe su línea `Exec=` para que apunte a la ubicación real de este repositorio (funciona aunque lo clones en otra ruta).
 
-   ```ini
-   Exec=/home/carly/Documentos/Scripts/Tools/nemo_imagetools/v2/nemo_imagetools_v2.sh jpg80 %F
-   ```
+   Los `.nemo_action` del repositorio ya apuntan a `/home/carly/Documentos/GitHub/MyScripts/Scripts/Linux/nemo_imagetools/`; si prefieres copiarlos a mano, copia también el `.sh` y ajusta esa ruta en `Exec=`.
 
-   Cámbiala por la ruta real donde tengas este directorio.
+2. Para tener el submenú «Convertir/Recomprimir imágenes», organízalo en *Nemo → Menú → Editar → Preferencias → Complementos → Editar Diseño* (ver captura).
 
-3. Para tener el submenú «Convertir/Recomprimir imágenes», organízalo en *Nemo → Menú → Editar → Preferencias → Complementos → Editar Diseño* (ver captura).
-
-4. Reinicia Nemo:
+3. Reinicia Nemo:
 
    ```bash
    nemo -q

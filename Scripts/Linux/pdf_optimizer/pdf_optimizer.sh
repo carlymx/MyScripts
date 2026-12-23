@@ -1,5 +1,5 @@
 #####
-# Script: optimizar_PDF.sh
+# Script: pdf_optimizer.sh
 # Versión: 1.0
 # Descripción: Extrae, limpia y reescala imágenes de un PDF escaneado (CCITT) y lo vuelve a empaquetar.
 # Autor: carlymx@gmail.com

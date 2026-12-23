@@ -59,7 +59,7 @@ fotos_convertidos/
 ## 📋 Ejecución
 
 ```bash
-python3 Compresor_Fotografoco_v3.4.py
+python3 Compresor_Fotografico_v3.4.py
 ```
 
 ## 📄 Ejemplo de Uso

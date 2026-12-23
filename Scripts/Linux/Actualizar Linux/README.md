@@ -1,49 +1,40 @@
 # Actualizar Linux (Debian / Ubuntu)
 
-`Actualiza_Linux_Debian.sh` es un lote de comandos `apt`/`dpkg` para actualizar y limpiar un sistema basado en Debian (Ubuntu, Linux Mint, etc.).
+`Actualiza_Linux_Debian.sh` actualiza y limpia un sistema basado en Debian (Ubuntu, Linux Mint, etc.) con `apt` y `dpkg`.
 
 ## Contenido
 
-```bash
-sudo apt-get update
-sudo apt-get full-upgrade
-sudo apt-get install -f
-sudo dpkg --configure -a
-sudo apt-get clean && sudo apt-get autoclean
-sudo apt-get remove && sudo apt-get autoremove
-sudo apt-get purge
-sudo apt-get dist-upgrade
-```
+El script ejecuta, en orden:
+
+| Paso | Comando | Efecto |
+| --- | --- | --- |
+| 1 | `sudo apt-get update` | actualiza la lista de paquetes |
+| 2 | `sudo apt-get full-upgrade` | actualiza lo instalado (permite instalar/retirar dependencias) |
+| 3 | `sudo apt-get install -f` | arregla dependencias rotas |
+| 4 | `sudo dpkg --configure -a` | termina de configurar paquetes a medias |
+| 5 | `sudo apt-get clean` + `sudo apt-get autoclean` | vacía la caché de paquetes |
+| 6 | `sudo apt-get autoremove --purge` | quita dependencias huérfanas y sus configuraciones |
+| 7 | `apt list --upgradable` | muestra si queda algo pendiente (informativo) |
+
+`dist-upgrade` ya es un alias de `full-upgrade`, así que no se repite; y las antiguas líneas `apt-get remove` y `apt-get purge` sin paquetes (que fallaban) se sustituyeron por `apt-get autoremove --purge`.
 
 ## Uso
-
-El archivo no tiene shebang; se ejecuta con `bash`:
 
 ```bash
 chmod +x Actualiza_Linux_Debian.sh
 ./Actualiza_Linux_Debian.sh      # o: bash Actualiza_Linux_Debian.sh
 ```
 
-Pide la contraseña de `sudo` la primera vez. Revisa la salida: como no hay `set -e`, si un paso falla el resto sigue ejecutándose.
+Opciones:
 
-## Qué hace cada paso
+```bash
+bash Actualiza_Linux_Debian.sh --help
+```
 
-| Paso | Comando | Efecto |
-| --- | --- | --- |
-| 1 | `apt-get update` | actualiza la lista de paquetes |
-| 2 | `apt-get full-upgrade` | actualiza lo instalado (permite instalar/retirar dependencias) |
-| 3 | `apt-get install -f` | arregla dependencias rotas |
-| 4 | `dpkg --configure -a` | termina de configurar paquetes a medias |
-| 5 | `apt-get clean && apt-get autoclean` | vacía la caché de paquetes |
-| 6 | `apt-get remove && apt-get autoremove` | ver nota |
-| 7 | `apt-get purge` | ver nota |
-| 8 | `apt-get dist-upgrade` | alias de `full-upgrade` |
+Pide la contraseña de `sudo` la primera vez. Usa `set -euo pipefail`: si un paso falla, el script se detiene y devuelve código de error.
 
-## Limitaciones conocidas
+## Notas
 
-- `apt-get remove` y `apt-get purge` **sin argumentos fallan** (`E: el comando remove/purge necesita al menos un paquete`). Además, al estar unidos con `&&`, `autoremove` no llega a ejecutarse.
-- `dist-upgrade` (paso 8) es hoy un alias de `full-upgrade` (paso 2), así que la segunda actualización suele ser instantánea.
-
-Para un uso real se recomienda ejecutar los pasos a mano o cambiar esas líneas por `sudo apt-get autoremove --purge` (y usar `apt-get purge` solo con paquetes concretos).
-
-> **Aviso**: `full-upgrade`/`dist-upgrade` pueden retirar paquetes e instalar/actualizar el kernel. Revisa siempre la lista de cambios antes de confirmar.
+- `full-upgrade` puede actualizar el kernel y retirar paquetes; revisa la lista de cambios antes de confirmar.
+- `autoremove --purge` elimina paquetes que ya no necesita nada y sus archivos de configuración; si quieres conservarlos, usa `sudo apt-get autoremove` a mano.
+- Para ejecutarlo desatendido (por ejemplo, en un cron) usa `sudo -v` antes o una regla `NOPASSWD` de `sudoers`.

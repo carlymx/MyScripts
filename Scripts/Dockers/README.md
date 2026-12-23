@@ -7,13 +7,13 @@ Colección de archivos YAML (Docker Compose / Portainer Stacks) para levantar se
 | Archivo | Servicio | Imagen | Puertos |
 | --- | --- | --- | --- |
 | `7dtd-server.yaml` | 7 Days to Die (dedicado, LinuxGSM) | `vinanrra/7dtd-server` | 26900 TCP/UDP (juego), 26901-26902 UDP (consulta), 8080-8082 TCP (web/telnet) |
-| `corekepper-server.yalm` | Core Keeper (dedicado) | `escaping/core-keeper-dedicated` | 27015 UDP (juego), 27016 UDP (Steam/query) |
+| `corekeeper-server.yaml` | Core Keeper (dedicado) | `escaping/core-keeper-dedicated` | 27015 UDP (juego), 27016 UDP (Steam/query) |
 | `pzserver.yaml` | Project Zomboid (dedicado, LinuxGSM) | `gameservermanagers/gameserver:pz` | 16261 UDP (handshake), 16262 UDP (datos) |
 | `satisfactory_server.yaml` | Satisfactory (dedicado) | `wolveix/satisfactory-server` | 7777 TCP/UDP, 8888 TCP (API) |
 | `my_dlna.yaml` | Guía + YAML de servidor DLNA/UPnP (MiniDLNA) | `vladgh/minidlna` | modo `host` |
 | `Terraria_Docker.md` | Guía de Terraria (Vanilla y TShock) | `beardedio/terraria`, `ghcr.io/pryaxis/tshock` | 7777/7778 TCP |
 
-Nota de nombres: `corekepper-server.yalm` conserva el nombre original (con «corekepper» y extensión `.yalm`); el contenido es YAML válido y Portainer lo acepta igual. Si se prefiere, se puede renombrar a `corekeeper-server.yaml`.
+Nota histórica: el archivo de Core Keeper se llamaba `corekepper-server.yalm` (errata y extensión `.yalm`); se renombró a `corekeeper-server.yaml`.
 
 ## Uso general
 

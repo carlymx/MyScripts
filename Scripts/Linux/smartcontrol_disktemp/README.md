@@ -5,8 +5,9 @@
 ## Funcionamiento
 
 - Detecta discos con el patrón `/dev/nvme[0-9]n[0-9]`.
-- Lee la temperatura con `sudo nvme smart-log <disco>` (campo `temperature`).
+- Cada `INTERVALO` segundos (10 por defecto) lee la temperatura con `sudo nvme smart-log <disco>`.
 - Si la temperatura es mayor o igual que `UMBRAL` (70 °C por defecto), lanza una notificación crítica con `notify-send` y lo muestra en la terminal.
+- Si una lectura falla (sin permisos, error de `nvme`...), lo indica y continúa con el siguiente disco sin romper el bucle.
 - Se detiene con `Ctrl+C`.
 
 ## Requisitos
@@ -29,9 +30,9 @@ chmod +x script_nvme_temp_control.sh
 ## Personalización
 
 - Umbral: edita `UMBRAL=70` al principio del script.
-- Intervalo: cambia `sleep 10` (la cabecera dice «cada 60 segundos», pero el bucle espera 10).
+- Intervalo: edita `INTERVALO=10` (se usa tanto en el mensaje de inicio como en `sleep`).
 
 ## Notas
 
 - Pensado para ejecutarse en una terminal; no es un servicio. Para dejarlo permanente, ejecútalo con `systemd --user` o como tarea al inicio.
-- El bucle es infinito y no usa `set -e`: si una lectura falla (por ejemplo, sin permisos), `TEMP` puede quedar vacío y la comparación `[ "$TEMP" -ge "$UMBRAL" ]` dará error en esa iteración.
+- El bucle es infinito; se detiene con `Ctrl+C`.
